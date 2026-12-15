@@ -1,0 +1,204 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    font-family: Arial, sans-serif;
+    background: #fff;
+    padding: 15px;
+}
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 25px;
+    border-bottom: 1px solid #eee;
+}
+.nav1, .nav2 {
+    display: flex;
+    gap: 25px;
+}
+button {
+    border: none;
+    background: white;
+    cursor: pointer;
+    font-size: 15px;
+}
+.nav h1 {
+    font-size: 28px;
+}
+.nav1 button:hover {
+    color: blue;
+}
+.product-details {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 35px;
+    padding: 30px;
+    max-width: 1200px;
+    margin: auto;
+}
+.image-section {
+    display: flex;
+    gap: 15px;
+}
+.thumbnail {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    width: 75px;
+}
+.thumbnail img {
+    width: 70px;
+    height: 85px;
+    object-fit: cover;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+}
+.main-image {
+    flex: 1;
+    height: 500px;
+    background: #f8eee2;
+    border-radius: 8px;
+    overflow: hidden;
+}
+.main-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+.details-section {
+    padding: 10px;
+}
+.details-section h1 {
+    font-size: 30px;
+    margin-bottom: 12px;
+}
+.rating {
+    margin-bottom: 15px;
+}
+.rating span {
+    color: orange;
+}
+.rating small {
+    color: gray;
+}
+.price {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 20px;
+}
+.price h2 {
+    font-size: 28px;
+}
+.price del {
+    color: gray;
+}
+.discount {
+    background: #ead0b7;
+    padding: 7px 12px;
+    border-radius: 5px;
+    font-size: 13px;
+}
+.description {
+    line-height: 1.6;
+    margin-bottom: 25px;
+    color: #555;
+}
+.option {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    margin-bottom: 25px;
+}
+.color-options {
+    display: flex;
+    gap: 12px;
+}
+.color-btn {
+    width: 25px;
+    height: 25px;
+    border-radius: 50%;
+    border: 2px solid #ccc;
+    cursor: pointer;
+}
+.color-btn.selected {
+    outline: 2px solid black;
+    outline-offset: 3px;
+}
+.sizes {
+    display: flex;
+    gap: 12px;
+}
+.size-btn {
+    width: 45px;
+    height: 40px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+}
+.size-btn.active {
+    background: black;
+    color: white;
+}
+.cart-section {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-top: 30px;
+}
+.add-cart {
+    background: black;
+    color: white;
+    padding: 12px;
+    flex: 1;
+    border-radius: 5px;
+    font-weight: bold;
+}
+.quantity {
+    display: flex;
+    align-items: center;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+}
+.quantity[hidden] {
+    display: none;
+}
+.quantity button {
+    padding: 10px 15px;
+    font-size: 18px;
+}
+.quantity span {
+    padding: 0 15px;
+    font-weight: bold;
+}
+.buy-now {
+    width: 100%;
+    border: 1px solid black;
+    padding: 12px;
+    margin-top: 12px;
+    border-radius: 5px;
+    font-weight: bold;
+}
+.accordion {
+    margin-top: 25px;
+}
+.accordion-item {
+    border-top: 1px solid #ddd;
+}
+.accordion-heading {
+    display: flex;
+    justify-content: space-between;
+    padding: 15px 0;
+    cursor: pointer;
+}
+.accordion-item p {
+    display: none;
+    padding: 10px 0 15px;
+    color: #666;
+    line-height: 1.5;
+}
+.accordion-item.open p {
+    display: block;
+}

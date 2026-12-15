@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Snapy - Product Details</title>
+    <link rel="stylesheet" href="detail.css">
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+</head>
+<body>
+<div class="navbar">
+    <div class="nav">
+       <h1>Snapy</h1>
+      </div>
+         <div class="nav1">
+      <button onclick="window.location.href='home.html'">Home</button>
+   <button onclick="window.location.href='product.html'">Product</button>
+            <button onclick="window.location.href='cart.html'">Cart</button>
+        </div>
+        <div class="nav2">
+            <button><i class="fa-solid fa-magnifying-glass"></i></button>
+            <button onclick="window.location.href='cart.html'"><i class="fa-solid fa-cart-shopping"></i></button>
+            <button><i class="fa-solid fa-user"></i></button>
+        </div>
+    </div>
+    <div class="product-details">
+        <div class="image-section">
+         <div class="thumbnail">
+        <img id="thumb1" src="" alt="Product thumbnail">
+        </div>
+        <div class="main-image">
+            <img id="productImage" src="" alt="Product image">
+            </div>
+        </div>
+        <div class="details-section">
+            <h1 id="productName">Product Name</h1>
+            <div class="rating">
+                <span>★★★★★</span>
+                <small>(1,200 reviews)</small>
+            </div>
+            <div class="price">
+                <h2 id="productPrice">₹0</h2>
+                <del id="oldPrice"></del>
+                <span class="discount">30% OFF</span>
+            </div>
+            <p class="description" id="productDescription">Product description</p>
+            <div class="option">
+                <h4>Color:</h4>
+                <div id="colorOptions" class="color-options"></div>
+            </div>
+            <div class="option">
+                <h4>Size:</h4>
+                <div class="sizes">
+                    <button class="size-btn">S</button>
+                    <button class="size-btn">M</button>
+                    <button class="size-btn">L</button>
+                    <button class="size-btn">XL</button>
+                </div>
+            </div>
+            <div class="cart-section">
+                <button
+                    class="add-cart"
+                    id="addCartBtn"
+                    onclick="addToCart()">
+                    Add to Cart
+                </button>
+                <div class="quantity" id="quantityControls" hidden>
+                    <button onclick="changeQuantity(-1)">−</button>
+                    <span id="quantity">1</span>
+                    <button onclick="changeQuantity(1)">+</button>
+                </div>
+            </div>
+            <button class="buy-now" onclick="buyNow()">
+                Buy Now
+            </button>
+            <div class="accordion">
+                <div class="accordion-item">
+                    <div class="accordion-heading" onclick="toggleInfo(this)">
+                        Product Details
+                        <span>+</span>
+                    </div>
+                    <p id="extraDetails">
+                    Product details will appear here.
+                    </p>
+                </div>
+                <div class="accordion-item">
+                    <div class="accordion-heading" onclick="toggleInfo(this)">
+                        Shipping & Returns
+                        <span>+</span>
+                    </div>
+                    <p>
+                Free shipping and easy returns available.
+                    </p>
+                </div>
+                <div class="accordion-item">
+                    <div class="accordion-heading" onclick="toggleInfo(this)">
+                        Customer Reviews
+                        <span>+</span>
+                    </div>
+                    <p>
+                        Customers love our quality and comfort.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="detail.js"></script>
+    <script src="cart.js"></script>
+</body>
+</html>

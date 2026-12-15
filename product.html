@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Snapy Products</title>
+    <link rel="stylesheet" href="product.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+</head>
+<body>
+
+    <div class="navbar">
+        <div class="nav">
+            <h1>Snapy</h1>
+        </div>
+
+        <div class="nav1">
+            <button onclick="window.location.href='home.html'">Home</button>
+            <button>Products</button>
+            <button onclick="window.location.href='cart.html'">Cart</button>
+        </div>
+
+        <div class="nav2">
+            <button><i class="fa-solid fa-magnifying-glass"></i></button>
+            <button onclick="window.location.href='cart.html'">
+                <i class="fa-solid fa-cart-shopping"></i>
+            </button>
+            <button><i class="fa-solid fa-user"></i></button>
+        </div>
+    </div>
+
+    <div class="heading">
+        <div>
+            <h1>Our Collection</h1>
+            Discover fashion that fits your style.
+        </div>
+        <b>Home &gt; Products</b>
+    </div>
+
+    <div class="main">
+
+        <div class="access">
+            <h3>Filter By</h3>
+            <br>
+
+            <h4>Category</h4><br>
+            <input type="checkbox"> <label>Men (24)</label><br><br>
+            <input type="checkbox"> <label>Women (32)</label><br><br>
+            <input type="checkbox"> <label>Accessories (18)</label>
+
+            <br><br>
+
+            <h4>Price Range</h4><br>
+            <input type="range" id="price" min="0" max="10000" value="10000">
+            <p>₹0 - ₹<span id="amount">10,000</span></p>
+
+            <br>
+
+            <h4>Size</h4><br>
+            <input type="checkbox"> S
+            <input type="checkbox"> M
+            <input type="checkbox"> L
+            <input type="checkbox"> XL
+
+            <br><br>
+
+            <h4>Color</h4><br>
+            <div class="colors">
+                <button class="black"></button>
+                <button class="cream"></button>
+                <button class="grey"></button>
+                <button class="red"></button>
+            </div>
+        </div>
+
+        <div class="products">
+
+            <div class="sort">
+                <select>
+                    <option>Sort by: Popular</option>
+                    <option>Price: Low to High</option>
+                    <option>Price: High to Low</option>
+                    <option>Newest</option>
+                </select>
+
+                <p>6 Products</p>
+            </div>
+
+            <div class="product-container">
+
+                <div class="card">
+                    <a href="detail.html?id=shirt">
+                        <img src="/IMG/shirt.jpeg" alt="Men's Shirt">
+                    </a>
+                    <h4>Men's Classic Shirt</h4>
+                    <p>₹1,999</p>
+                </div>
+
+                <div class="card">
+                    <a href="detail.html?id=trenchcoat">
+                        <img src="/IMG/trenchcoat.jpeg" alt="Women's Coat">
+                    </a>
+                    <h4>Women's Trench Coat</h4>
+                    <p>₹3,499</p>
+                </div>
+
+                <div class="card">
+                    <a href="detail.html?id=hoodie">
+                        <img src="/IMG/hoodie.jpeg" alt="Men's Hoodie">
+                    </a>
+                    <h4>Men's Hoodie</h4>
+                    <p>₹2,499</p>
+                </div>
+
+                <div class="card">
+                    <a href="detail.html?id=womentop">
+                        <img src="/IMG/womentop.jpeg" alt="Women's Top">
+                    </a>
+                    <h4>Women's Top</h4>
+                    <p>₹1,499</p>
+                </div>
+
+                <div class="card">
+                    <a href="detail.html?id=sweater">
+                        <img src="/IMG/sweater.jpeg" alt="Men's Sweater">
+                    </a>
+                    <h4>Men's Sweater</h4>
+                    <p>₹2,999</p>
+                </div>
+
+                <div class="card">
+                    <a href="detail.html?id=dress">
+                        <img src="/IMG/womendress.jpeg" alt="Women's Dress">
+                    </a>
+                    <h4>Women's Dress</h4>
+                    <p>₹3,999</p>
+                </div>
+            </div>
+            <div class="pages">
+                <button class="active">1</button>
+                <button>2</button>
+                <button>3</button>
+                <button><i class="fa-solid fa-arrow-right"></i></button>
+            </div>
+        </div>
+    </div>
+    <script src="product.js"></script>
+</body>
+</html>
